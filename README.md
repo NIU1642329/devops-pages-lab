@@ -4,16 +4,16 @@ DevOps 軟體開發與維運 · NTUST · Fall 2026 · Assignment 7: GitHub Pages
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [NIU1642329/todolite-devops-project](https://github.com/NIU1642329/todolite-devops-project/commit/37b8453aac7e37e667ec94739df36872ebd9ede3)
-2. 📝 Committed to main in [NIU1642329/todolite-devops-project](https://github.com/NIU1642329/todolite-devops-project/commit/074f38480bf381467814eefc76f050327a282adc)
-3. 🔀 Merged PR #8 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/8)
-4. Added [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project)
-5. 📥 Opened PR #8 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/8)
-6. 🍴 Forked [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project)
-7. 📝 Committed to main in [NIU1642329/devsecops-lab](https://github.com/NIU1642329/devsecops-lab/commit/72db32d3fb827df730edbe5a433d76018a8a8960)
-8. 📝 Committed to fix/codeql-xss in [NIU1642329/devsecops-lab](https://github.com/NIU1642329/devsecops-lab/commit/4b025831f44dc5f2661703d8bc27861a7b287b05)
-9. 📝 Committed to main in [NIU1642329/devsecops-lab](https://github.com/NIU1642329/devsecops-lab/commit/802dc3e9d112a1aefc45c14c555cac14432b9dac)
-10. 📝 Committed to main in [NIU1642329/devsecops-lab](https://github.com/NIU1642329/devsecops-lab/commit/ff53d8f4118020a1bd27f871356253f2395101d3)
+1. 🆕 Opened issue #21 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/issues/21)
+2. 👤 Assigned PR #22 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/22)
+3. 📥 Opened PR #22 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/22)
+4. 👤 Assigned issue #21 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/issues/21)
+5. 🏷️ Added a label to issue #21 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/issues/21)
+6. 📝 Committed to main in [NIU1642329/todolite-devops-project](https://github.com/NIU1642329/todolite-devops-project/commit/37b8453aac7e37e667ec94739df36872ebd9ede3)
+7. 📝 Committed to main in [NIU1642329/todolite-devops-project](https://github.com/NIU1642329/todolite-devops-project/commit/074f38480bf381467814eefc76f050327a282adc)
+8. 🔀 Merged PR #8 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/8)
+9. Added [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project)
+10. 📥 Opened PR #8 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/8)
 <!--END_SECTION:activity-->
 
 ## About this site
